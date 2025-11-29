@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.view.JeepMenuViewTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-05-12T20:22:30.788Z" hostname="DESKTOP-FI1B30V" time="1.917">
+  <properties/>
+  <testcase name="testHideMenu" classname="test.view.JeepMenuViewTest" time="1.875"/>
+  <testcase name="testConstruction" classname="test.view.JeepMenuViewTest" time="0.004"/>
+  <testcase name="testShowMenu" classname="test.view.JeepMenuViewTest" time="0.019"/>
+  <testcase name="testCanMoveTo" classname="test.view.JeepMenuViewTest" time="0.01"/>
+  <testcase name="testMenuItemsExist" classname="test.view.JeepMenuViewTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

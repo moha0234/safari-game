@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.model.JeepModelTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-05-12T20:22:26.051Z" hostname="DESKTOP-FI1B30V" time="3.422">
+  <properties/>
+  <testcase name="testUpdate_Touring" classname="test.model.JeepModelTest" time="2.858"/>
+  <testcase name="testStartTour" classname="test.model.JeepModelTest" time="0.318"/>
+  <testcase name="testOrientationUpdates" classname="test.model.JeepModelTest" time="0.135"/>
+  <testcase name="testCanMoveTo" classname="test.model.JeepModelTest" time="0.058"/>
+  <testcase name="testConstructor" classname="test.model.JeepModelTest" time="0.05"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

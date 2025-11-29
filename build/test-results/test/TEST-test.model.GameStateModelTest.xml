@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.model.GameStateModelTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-05-12T20:22:30.675Z" hostname="DESKTOP-FI1B30V" time="0.113">
+  <properties/>
+  <testcase name="testMoneyChangeListener" classname="test.model.GameStateModelTest" time="0.089"/>
+  <testcase name="testSpendMoney_Insufficient" classname="test.model.GameStateModelTest" time="0.004"/>
+  <testcase name="testTogglePause" classname="test.model.GameStateModelTest" time="0.002"/>
+  <testcase name="testSetGameSpeed" classname="test.model.GameStateModelTest" time="0.002"/>
+  <testcase name="testAddMoney" classname="test.model.GameStateModelTest" time="0.002"/>
+  <testcase name="testInitialState" classname="test.model.GameStateModelTest" time="0.001"/>
+  <testcase name="testSpendMoney_Sufficient" classname="test.model.GameStateModelTest" time="0.004"/>
+  <testcase name="testGetRoadCost" classname="test.model.GameStateModelTest" time="0.001"/>
+  <system-out><![CDATA[Added $1000. New balance: $161000
+Added $5000. New balance: $165000
+Spent $10000. New balance: $150000
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

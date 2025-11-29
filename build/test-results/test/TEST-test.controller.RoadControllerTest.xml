@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.controller.RoadControllerTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2025-05-12T20:22:34.600Z" hostname="DESKTOP-FI1B30V" time="0.053">
+  <properties/>
+  <testcase name="testCanBuildRoad_InsufficientFunds" classname="test.controller.RoadControllerTest" time="0.004"/>
+  <testcase name="testPlaceRoad" classname="test.controller.RoadControllerTest" time="0.008"/>
+  <testcase name="testAddRoad" classname="test.controller.RoadControllerTest" time="0.004"/>
+  <testcase name="testConnectRoads" classname="test.controller.RoadControllerTest" time="0.006"/>
+  <testcase name="testCanBuildRoad" classname="test.controller.RoadControllerTest" time="0.003"/>
+  <testcase name="testAddRoad_OutOfBounds" classname="test.controller.RoadControllerTest" time="0.004"/>
+  <testcase name="testGetRoadViewAt" classname="test.controller.RoadControllerTest" time="0.005"/>
+  <testcase name="testRemoveRoad" classname="test.controller.RoadControllerTest" time="0.004"/>
+  <testcase name="testIsRoadAt" classname="test.controller.RoadControllerTest" time="0.003"/>
+  <testcase name="testGetRoadCost" classname="test.controller.RoadControllerTest" time="0.002"/>
+  <testcase name="testRemoveRoad_OutOfBounds" classname="test.controller.RoadControllerTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

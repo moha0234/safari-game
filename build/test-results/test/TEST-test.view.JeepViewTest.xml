@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.view.JeepViewTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-05-12T20:22:32.706Z" hostname="DESKTOP-FI1B30V" time="0.829">
+  <properties/>
+  <testcase name="testDraw" classname="test.view.JeepViewTest" time="0.391"/>
+  <testcase name="testConstruction" classname="test.view.JeepViewTest" time="0.102"/>
+  <testcase name="testAnimationFramesLoaded" classname="test.view.JeepViewTest" time="0.114"/>
+  <testcase name="testDrawWithMovement" classname="test.view.JeepViewTest" time="0.121"/>
+  <testcase name="testDrawWithDirectionChange" classname="test.view.JeepViewTest" time="0.1"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
